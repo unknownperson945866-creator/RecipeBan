@@ -1,8 +1,8 @@
 name: RecipeBan
 version: '${version}'
-main: fun.bloodysmp.recipeban.RecipeBan
+main: dev.fridaysmp.recipeban.RecipeBan
 api-version: '1.21'
-author: BLOODY SMP
+author: Friday SMP
 description: Blocks configured item recipes across crafting, smithing, furnaces and crafters.
 commands:
   recipeban:
