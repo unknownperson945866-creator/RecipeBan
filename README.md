@@ -1,5 +1,7 @@
 # RecipeBan
 
+**Project/server:** Friday SMP. This plugin is independent of BLOODY SMP.
+
 A lightweight Paper plugin that blocks recipes by their **result item**. Existing items remain usable and are not removed.
 
 ## Target
