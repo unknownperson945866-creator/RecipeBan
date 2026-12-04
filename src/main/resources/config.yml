@@ -1,0 +1,30 @@
+# RecipeBan - materials whose OUTPUT recipes are blocked.
+# Use Bukkit Material names (uppercase). Existing items are not removed.
+blocked-recipes:
+  - NETHERITE_INGOT
+  - NETHERITE_SCRAP
+  - NETHERITE_BLOCK
+  - NETHERITE_SWORD
+  - NETHERITE_PICKAXE
+  - NETHERITE_AXE
+  - NETHERITE_SHOVEL
+  - NETHERITE_HOE
+  - NETHERITE_HELMET
+  - NETHERITE_CHESTPLATE
+  - NETHERITE_LEGGINGS
+  - NETHERITE_BOOTS
+  - NETHERITE_UPGRADE_SMITHING_TEMPLATE
+
+messages:
+  prefix: '&8[&cRecipeBan&8] '
+  blocked: '&cThat recipe is disabled on this server.'
+  no-permission: '&cYou do not have permission.'
+  usage: '&eUsage: /recipeban <ban|unban|list|reload> [MATERIAL]'
+  invalid-material: '&cUnknown material: &f%material%'
+  already-blocked: '&e%material% is already blocked.'
+  now-blocked: '&aBlocked recipes producing &f%material%&a.'
+  not-blocked: '&e%material% was not blocked.'
+  unblocked: '&aRecipes producing &f%material%&a are now allowed.'
+  list-empty: '&eNo recipes are currently blocked.'
+  list-header: '&6Blocked recipe outputs: &f%count%'
+  reloaded: '&aConfiguration reloaded.'
