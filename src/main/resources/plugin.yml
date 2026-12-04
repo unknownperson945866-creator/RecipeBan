@@ -1,0 +1,15 @@
+name: RecipeBan
+version: '${version}'
+main: fun.bloodysmp.recipeban.RecipeBan
+api-version: '1.21'
+author: BLOODY SMP
+description: Blocks configured item recipes across crafting, smithing, furnaces and crafters.
+commands:
+  recipeban:
+    description: Manage blocked recipes.
+    usage: /recipeban <ban|unban|list|reload>
+    aliases: [rb]
+permissions:
+  recipeban.admin:
+    description: Allows managing blocked recipes.
+    default: op
